@@ -74,14 +74,14 @@
     "href": "recent.html",
     "title": "Recent fires",
     "section": "",
-    "text": "INCOMPLETE DRAFT FOR INTERNAL CONSUMPTION ONLY"
+    "text": "Data through 2024. Source: Short (2026) FPA Fire Occurrence Database, 7th edition (1992–2024), clipped to the Northwoods assessment boundary + 10 km. DOI 10.2737/RDS-2013-0009.7"
   },
   {
     "objectID": "recent.html#summary",
     "href": "recent.html#summary",
     "title": "Recent fires",
     "section": "Summary",
-    "text": "Summary\nIn the period between 1992 and 2020 over 74,000 fires were recorded for the Northwoods region (data from Short 2022). While most of these were immediately suppressed, this number is substantial. Below we explore:\n\nfire count and size trends\nseasonality\nlocation"
+    "text": "Summary\nFrom 1992–2024, 88,424 fires were recorded in the Northwoods clip. Mean ~2,680 fires/year (range 1,305–4,328)** and mean ~30,441 acres/year. Most fires are suppressed quickly; a small number of larger fires move the acreage totals."
   },
   {
     "objectID": "recent.html#fire-count-and-monthly-trends",
@@ -95,7 +95,7 @@
     "href": "recent.html#fire-size-distribution",
     "title": "Recent fires",
     "section": "Fire size distribution",
-    "text": "Fire size distribution\nRoughly 70,000 of the reported fires were less than 10 acres, and ~600 fires were greater than 100 acres."
+    "text": "Fire size distribution\nMost reported fires are under 10 acres; fires ≥100 acres are uncommon but matter for acres burned."
   },
   {
     "objectID": "recent.html#spatial-distribution-of-fires",
@@ -103,5 +103,26 @@
     "title": "Recent fires",
     "section": "Spatial Distribution of Fires",
     "text": "Spatial Distribution of Fires\nFor the map below I clipped the Short (2022) fire occurrence data to the Northwoods perimeter with a buffer of 10km, as this data was coupled with perimeter data for exploration as some fires extended outside of the Northwoods area. The dataset has a cause attribute which was used to categorize ‘natural’ vs. ‘human’ causes.\n\n\n\nFire occurances within the Northwods fire assessment boundary (plus 10km buffer) for 1992 - 2020."
+  },
+  {
+    "objectID": "recent.html#fire-count-and-acres-by-year",
+    "href": "recent.html#fire-count-and-acres-by-year",
+    "title": "Recent fires",
+    "section": "Fire count and acres by year",
+    "text": "Fire count and acres by year"
+  },
+  {
+    "objectID": "recent.html#seasonality",
+    "href": "recent.html#seasonality",
+    "title": "Recent fires",
+    "section": "Seasonality",
+    "text": "Seasonality\nApril remains the peak month for starts. Acres burned do not always follow the same calendar — late-season and drought years can punch above their start counts.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDay-of-year ridgeline (starts):"
+  },
+  {
+    "objectID": "recent.html#spatial-distribution",
+    "href": "recent.html#spatial-distribution",
+    "title": "Recent fires",
+    "section": "Spatial distribution",
+    "text": "Spatial distribution\nPoints are clipped to the Northwoods perimeter plus a 10 km buffer. Cause uses NWCG classification (human vs natural).\n\n\n\nFire starts within the Northwoods fire assessment boundary (+10 km), 1992–2024."
   }
 ]

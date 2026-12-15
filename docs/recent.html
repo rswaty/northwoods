@@ -2,23 +2,17 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.7.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Recent fires – Northwoods Fire Assessment</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,14 +35,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-92404dd89b1444827012a9e3a58cda88.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-8b348f4b4b74a528bf910da1e8c5139e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-92404dd89b1444827012a9e3a58cda88.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c9924f30961a38238e7d40523af2b125.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-de799c87de51268098fca1bf0575b91d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c9924f30961a38238e7d40523af2b125.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -294,9 +288,10 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#summary" id="toc-summary" class="nav-link active" data-scroll-target="#summary">Summary</a></li>
-  <li><a href="#fire-count-and-monthly-trends" id="toc-fire-count-and-monthly-trends" class="nav-link" data-scroll-target="#fire-count-and-monthly-trends">Fire Count and Monthly Trends</a></li>
+  <li><a href="#fire-count-and-acres-by-year" id="toc-fire-count-and-acres-by-year" class="nav-link" data-scroll-target="#fire-count-and-acres-by-year">Fire count and acres by year</a></li>
+  <li><a href="#seasonality" id="toc-seasonality" class="nav-link" data-scroll-target="#seasonality">Seasonality</a></li>
   <li><a href="#fire-size-distribution" id="toc-fire-size-distribution" class="nav-link" data-scroll-target="#fire-size-distribution">Fire size distribution</a></li>
-  <li><a href="#spatial-distribution-of-fires" id="toc-spatial-distribution-of-fires" class="nav-link" data-scroll-target="#spatial-distribution-of-fires">Spatial Distribution of Fires</a></li>
+  <li><a href="#spatial-distribution" id="toc-spatial-distribution" class="nav-link" data-scroll-target="#spatial-distribution">Spatial distribution</a></li>
   </ul>
 </nav>
     </div>
@@ -323,19 +318,13 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><strong>INCOMPLETE DRAFT FOR INTERNAL CONSUMPTION ONLY</strong></p>
+<p><strong>Data through 2024.</strong> Source: Short (2026) FPA Fire Occurrence Database, 7th edition (1992–2024), clipped to the Northwoods assessment boundary + 10 km. <a href="https://doi.org/10.2737/RDS-2013-0009.7">DOI 10.2737/RDS-2013-0009.7</a></p>
 <section id="summary" class="level2">
 <h2 class="anchored" data-anchor-id="summary">Summary</h2>
-<p>In the period between 1992 and 2020 over 74,000 fires were recorded for the Northwoods region (data from Short 2022). While most of these were immediately suppressed, this number is substantial. Below we explore:</p>
-<ul>
-<li>fire count and size trends</li>
-<li>seasonality</li>
-<li>location</li>
-</ul>
+<p>From 1992–2024, <strong>88,424 fires</strong> were recorded in the Northwoods clip. Mean <strong>~2,680 fires/year</strong> (range 1,305–4,328)** and mean <strong>~30,441 acres/year</strong>. Most fires are suppressed quickly; a small number of larger fires move the acreage totals.</p>
 </section>
-<section id="fire-count-and-monthly-trends" class="level2">
-<h2 class="anchored" data-anchor-id="fire-count-and-monthly-trends">Fire Count and Monthly Trends</h2>
-<p>The mean number of fires per year in the Northwoods is ~2550, with a range of 1,220 - 4,242 per year.</p>
+<section id="fire-count-and-acres-by-year" class="level2">
+<h2 class="anchored" data-anchor-id="fire-count-and-acres-by-year">Fire count and acres by year</h2>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -345,8 +334,10 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<p><br></p>
-<p>The mean number of fires over the 28 year time period ranged from 6 - 1,0222, with the highest number of fires occurring in April.</p>
+</section>
+<section id="seasonality" class="level2">
+<h2 class="anchored" data-anchor-id="seasonality">Seasonality</h2>
+<p>April remains the peak month for <strong>starts</strong>. Acres burned do not always follow the same calendar — late-season and drought years can punch above their start counts.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -356,8 +347,16 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<p><br></p>
-<p>Pulling it altogether in the following ridgeline chart allows for exploration across months for the entire time period. The highest peaks represent 217 fires (which occurred July 14, 2005)</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="recent_files/figure-html/acres by month-1.png" class="img-fluid figure-img" width="960"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Day-of-year ridgeline (starts):</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -370,24 +369,24 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="fire-size-distribution" class="level2">
 <h2 class="anchored" data-anchor-id="fire-size-distribution">Fire size distribution</h2>
-<p>Roughly 70,000 of the reported fires were less than 10 acres, and ~600 fires were greater than 100 acres.</p>
+<p>Most reported fires are under 10 acres; fires ≥100 acres are uncommon but matter for acres burned.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="recent_files/figure-html/fire size ditribution-1.png" class="img-fluid figure-img" width="960"></p>
+<p><img src="recent_files/figure-html/fire size distribution-1.png" class="img-fluid figure-img" width="960"></p>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="spatial-distribution-of-fires" class="level2">
-<h2 class="anchored" data-anchor-id="spatial-distribution-of-fires">Spatial Distribution of Fires</h2>
-<p>For the map below I clipped the Short (2022) fire occurrence data to the Northwoods perimeter with a buffer of 10km, as this data was coupled with perimeter data for exploration as some fires extended outside of the Northwoods area. The dataset has a cause attribute which was used to categorize ‘natural’ vs.&nbsp;‘human’ causes.</p>
-<div class="quarto-figure quarto-figure-center" style="float:right; margin-left: 5%; fig-align:right; width:100%;">
+<section id="spatial-distribution" class="level2">
+<h2 class="anchored" data-anchor-id="spatial-distribution">Spatial distribution</h2>
+<p>Points are clipped to the Northwoods perimeter plus a 10 km buffer. Cause uses NWCG classification (human vs natural).</p>
+<div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="assets/fire_occ_1992_2020.jpg" class="img-fluid figure-img" alt=""></p>
-<figcaption>Fire occurances within the Northwods fire assessment boundary (plus 10km buffer) for 1992 - 2020.</figcaption>
+<p><img src="assets/fire_occ_1992_2024.png" class="img-fluid figure-img" alt="Map of Northwoods fire starts colored by human vs natural cause"></p>
+<figcaption>Fire starts within the Northwoods fire assessment boundary (+10 km), 1992–2024.</figcaption>
 </figure>
 </div>
 
@@ -459,14 +458,13 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
         }
-      }
-      return codeEl.innerText;
+        return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
